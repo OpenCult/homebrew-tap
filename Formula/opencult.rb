@@ -1,28 +1,28 @@
 class Opencult < Formula
   desc "Discover, install and deploy free, open source tools"
   homepage "https://opencult.org"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/OpenCult/opencult/releases/download/v0.1.1/opencult-aarch64-apple-darwin.tar.gz"
-      sha256 "ca294c6c8d57821f9ca9314bf98148e198b78a7f25c0cd88f3facf398e8ce1c2"
+      url "https://github.com/OpenCult/opencult/releases/download/v0.1.2/opencult-aarch64-apple-darwin.tar.gz"
+      sha256 "2155baaced5bd7eff95054557c8d923df060513d52613c8f08267d74936457a5"
     end
     on_intel do
-      url "https://github.com/OpenCult/opencult/releases/download/v0.1.1/opencult-x86_64-apple-darwin.tar.gz"
-      sha256 "9c148b4431586a939c4c9a4811bb078cabf88e764011bc047eb3b8475f96c4c7"
+      url "https://github.com/OpenCult/opencult/releases/download/v0.1.2/opencult-x86_64-apple-darwin.tar.gz"
+      sha256 "dd7f165a56d00a7a2e7af81db1bc70dd52df2ddd91c329060a14b9df46287603"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/OpenCult/opencult/releases/download/v0.1.1/opencult-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7eebe2dd77829f1a71ca238243808f005ad08cada59f0db7da5fb70d5bc399f0"
+      url "https://github.com/OpenCult/opencult/releases/download/v0.1.2/opencult-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b184026e3a932a75049db5bb0a381519311635181d895bb56ac30c7121cf1d0c"
     end
     on_intel do
-      url "https://github.com/OpenCult/opencult/releases/download/v0.1.1/opencult-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "93c5c4e3baf90839f62900ed9ed13a1b694ea45a44e70e51a67853943be1b622"
+      url "https://github.com/OpenCult/opencult/releases/download/v0.1.2/opencult-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1ad8e5ed2d98e069d55835adadbcd5b5fb3a4811fcac60aad1bede48ba9411b7"
     end
   end
 
