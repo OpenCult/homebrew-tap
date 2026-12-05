@@ -33,3 +33,7 @@ The [release workflow](https://github.com/OpenCult/opencult/blob/main/.github/wo
 ## Problems
 
 Report problems with the CLI or this formula in [OpenCult/opencult issues](https://github.com/OpenCult/opencult/issues).
+
+## License
+
+[MIT](LICENSE)
